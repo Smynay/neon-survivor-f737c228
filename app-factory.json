@@ -1,0 +1,12 @@
+{
+  "name": "Neon Survivor",
+  "engine": "Phaser",
+  "dimension": "2D",
+  "genre": "Arena survival roguelite",
+  "mechanics": ["free movement", "energy collection", "enemy evasion", "escalating swarm", "three lives", "score attack", "instant restart"],
+  "controls": ["WASD", "arrow keys", "touch drag", "pointer drag"],
+  "dependencies": { "phaser": "^3.90.0", "vite": "^6.1.0" },
+  "storage": "localStorage",
+  "pwa": { "enabled": true, "offline": true, "manifest": "./manifest.webmanifest", "serviceWorker": "./sw.js", "scope": "./" },
+  "deployment": { "target": "GitHub Pages", "base": "./", "buildCommand": "npm run build", "outputDir": "dist" }
+}
